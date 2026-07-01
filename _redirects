@@ -1,0 +1,4 @@
+# Inert on GitHub Pages (Jekyll ignores _-prefixed files). Active only if this
+# site is ever moved to Cloudflare Pages, where it guards the agent docs.
+/AGENTS.md / 301
+/CLAUDE.md / 301

@@ -1,0 +1,8 @@
+# GitHub Pages / Jekyll config.
+# Keep agent instruction files out of the published site so they aren't
+# publicly served at test.nano.org. See AGENTS.md.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - _redirects
+  - .assetsignore
